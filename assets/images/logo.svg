@@ -1,0 +1,19 @@
+<svg width="323" height="72" viewBox="0 0 323 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .wordmark { font: 700 12px Arial, sans-serif; letter-spacing: 6px; }
+      .submark { font: 600 8px Arial, sans-serif; letter-spacing: 4px; }
+    </style>
+  </defs>
+  <rect width="323" height="72" fill="none"/>
+  <path d="M72 18L39 35L21 29L45 10L72 18Z" fill="#F2C21B"/>
+  <path d="M72 27L39 42L23 40L48 25L72 27Z" fill="#F2C21B"/>
+  <path d="M72 37L39 51L23 53L48 38L72 37Z" fill="#F2C21B"/>
+  <path d="M251 18L284 35L302 29L278 10L251 18Z" fill="#F2C21B"/>
+  <path d="M251 27L284 42L300 40L275 25L251 27Z" fill="#F2C21B"/>
+  <path d="M251 37L284 51L300 53L275 38L251 37Z" fill="#F2C21B"/>
+  <path d="M161 15L172 28L161 38L150 28L161 15Z" fill="#F2C21B"/>
+  <path d="M161 38L167 41V58H155V41L161 38Z" fill="#F2C21B"/>
+  <text x="161.5" y="56" text-anchor="middle" fill="#FFFFFF" class="wordmark">SOAR HIGH</text>
+  <text x="161.5" y="66" text-anchor="middle" fill="#F2C21B" class="submark">CREATIVES</text>
+</svg>
